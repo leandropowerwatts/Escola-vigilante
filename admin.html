@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Painel Admin - Guarda Escolar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>Administrador</h2>
+
+  <h3>Cadastrar Vigilante</h3>
+  <input id="nome" placeholder="Nome do vigilante">
+  <input id="email" placeholder="Email do vigilante">
+  <input id="senha" placeholder="Senha inicial">
+  <button onclick="criarVigilante()">Criar Vigilante</button>
+
+  <p id="msg"></p>
+</div>
+
+<div class="card">
+  <h3>Vigilantes Cadastrados</h3>
+  <ul id="listaVigilantes"></ul>
+</div>
+
+<script type="module" src="js/firebase.js"></script>
+<script type="module" src="js/admin.js"></script>
+
+</body>
+</html>

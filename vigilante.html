@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Painel Vigilante - Guarda Escolar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2 id="nomeVigilante">Vigilante</h2>
+  <button onclick="logout()">Sair</button>
+</div>
+
+<div class="card">
+  <h3>Minha Escala</h3>
+  <div id="minhaEscala"></div>
+</div>
+
+<div class="card">
+  <h3>Escala Geral da Semana</h3>
+  <div id="escalaGeral"></div>
+</div>
+
+<div class="card">
+  <h3>Confirmar Presença</h3>
+  <div id="reader" style="width:280px"></div>
+</div>
+
+<script type="module" src="js/firebase.js"></script>
+<script src="https://unpkg.com/html5-qrcode"></script>
+<script type="module" src="js/vigilante.js"></script>
+
+</body>
+</html>
